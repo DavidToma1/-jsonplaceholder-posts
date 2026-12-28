@@ -13,7 +13,7 @@ app.get("/posts", async (req, res) => {
 	const response = await fetch("https://jsonplaceholder.typicode.com/posts");
 	const posts = await response.json();
 
-	res.send(posts);
+	res.json(posts);
 });
 
 app.listen(port, () => {
