@@ -16,5 +16,9 @@
   "bugs": {
     "url": "https://github.com/DavidToma1/-jsonplaceholder-posts/issues"
   },
-  "homepage": "https://github.com/DavidToma1/-jsonplaceholder-posts#readme"
+  "homepage": "https://github.com/DavidToma1/-jsonplaceholder-posts#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
 }
